@@ -1,0 +1,25 @@
+{
+  "name": "mcp-private-company-funding-history",
+  "version": "1.0.3",
+  "description": "MCP server for Private Company Funding History. Every SEC Form D and Form C funding round a private US company filed, from EDGAR. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-private-company-funding-history": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-private-company-funding-history"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
