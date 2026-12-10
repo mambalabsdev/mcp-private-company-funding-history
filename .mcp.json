@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-private-company-funding-history"
+        "@mambalabsdev/mcp-private-company-funding-history@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

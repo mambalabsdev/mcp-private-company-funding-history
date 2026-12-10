@@ -1,0 +1,49 @@
+{
+  "name": "mamba-private-company-funding-history",
+  "displayName": "Private Company Funding History",
+  "version": "1.0.3",
+  "description": "MCP server for Private Company Funding History. Every SEC Form D and Form C funding round a private US company filed, from EDGAR. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/private-company-funding-history",
+  "repository": "https://github.com/mambalabsdev/mcp-private-company-funding-history",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "funding",
+    "form-d",
+    "sec-edgar",
+    "venture-capital",
+    "crunchbase-alternative",
+    "startups",
+    "fundraising"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/private-company-funding-history",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-private-company-funding-history/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-private-company-funding-history": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-private-company-funding-history@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
