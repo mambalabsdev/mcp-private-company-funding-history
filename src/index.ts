@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get private company funding history",
     description:
-      "Look up private US companies on SEC EDGAR by legal name or CIK and return their funding history: one company row (offerings on file, total and largest Form D amount sold, first and latest filing, executives) plus one row per Form D private placement or Form C crowdfunding offering (amount offered and sold, first sale date, security types such as equity or SAFE, investor count, crowdfunding platform, filing link). Primary SEC filings only; rounds raised outside Regulation D and Regulation CF are not on EDGAR.",
+      "Look up private US companies on SEC EDGAR by legal name or CIK and return their funding history: one company row (offerings on file, total and largest Form D amount sold, first and latest filing, months since the latest filing, median months between rounds, executives) plus one row per Form D private placement or Form C crowdfunding offering (amount offered and sold, first sale date, security types such as equity or SAFE, investor count, crowdfunding platform, filing link). Primary SEC filings only; rounds raised outside Regulation D and Regulation CF are not on EDGAR.",
     annotations: {
       title: "Get private company funding history",
       readOnlyHint: false,

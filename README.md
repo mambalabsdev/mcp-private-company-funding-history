@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Private Company Funding History actor on Apify.
 
 ## What it does
 
-Give company legal names or SEC CIKs. For each company the actor finds its SEC entity, lists every Form D (private placement) and Form C (crowdfunding) offering it filed, and reads the latest document of each. You get one company row with totals and dates, and one row per offering with amounts offered and sold, the first sale date, security types, investor count, executives, the crowdfunding platform for Form C, and a link to the filing.
+Give company legal names or SEC CIKs. For each company the actor finds its SEC entity, lists every Form D (private placement) and Form C (crowdfunding) offering it filed, and reads the latest document of each. You get one company row with totals, dates, and raise timing (months since the latest filing, median months between rounds), and one row per offering with amounts offered and sold, the first sale date, security types, investor count, executives, the crowdfunding platform for Form C, and a link to the filing.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
