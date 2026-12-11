@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Private Company Funding History actor on Apify. Get the SEC funding filings of private US companies: one company row plus one row per round.
 
+![Private Company Funding History output sample](docs/screenshots/private-company-funding-history.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
